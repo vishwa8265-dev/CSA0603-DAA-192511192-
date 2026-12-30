@@ -1,0 +1,7 @@
+TASK 9 - EXPERIMENTAL PERFORMANCE
+n,linear_absent_ms,binary_absent_ms,hash_build_ms,hash_lookup_ms
+1000,0.029,0.002,0.068,0.000100
+10000,0.412,0.002,0.843,0.000120
+100000,4.159,0.003,11.893,0.000090
+1000000,45.435,0.003,140.941,0.000090
+Note: timings are environment-dependent; rerun on the submission computer.

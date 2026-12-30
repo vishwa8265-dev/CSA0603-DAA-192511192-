@@ -1,0 +1,7 @@
+TASK 2 - BASIC OPERATIONS
+Linear search: A[i] == target
+  Why: Inside the loop; up to n comparisons.
+Recursive binary search: A[mid] == target and ordering comparison
+  Why: One middle comparison per recursive level; interval halves.
+Hash search: Hash/key lookup and collision equality checks
+  Why: Bucket access; expected constant work with good distribution.

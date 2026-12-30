@@ -1,0 +1,6 @@
+print("TASK 10 - THEORY VS EXPERIMENT")
+print("Linear absent search grows with n because it checks every record.")
+print("Binary search grows logarithmically because each comparison halves the range.")
+print("Hash lookup is expected constant time after index construction; building the index grows linearly.")
+print("Small timing fluctuations can occur due to interpreter overhead, CPU scheduling, caching and measurement noise.")
+print("Use the Task 9 output generated on your own computer when writing the final measured comparison.")

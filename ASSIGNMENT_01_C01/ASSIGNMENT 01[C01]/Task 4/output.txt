@@ -1,0 +1,5 @@
+TASK 4 - CASE ANALYSIS
+Linear: best target first = 1 comparison; average successful = (n+1)/2; worst absent/last = n.
+Binary: best target at middle = 1 comparison; average and worst = Theta(log n).
+Hash: best/expected lookup = Theta(1); worst collision-heavy lookup = O(n).
+The cases differ because linear scan position varies, binary halves interval, and hashing depends on collisions.

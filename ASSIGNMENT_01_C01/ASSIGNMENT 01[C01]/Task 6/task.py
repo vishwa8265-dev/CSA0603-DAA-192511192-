@@ -1,0 +1,5 @@
+print("TASK 6 - RECURRENCE")
+print("Recursive binary search makes at most ONE recursive call.")
+print("Each call compares the middle key and discards about half the n records.")
+print("Subproblem size: floor(n/2); outside work: constant c; base case: n<=1.")
+print("Recurrence: T(n)=T(floor(n/2))+c for n>1; T(1)=c0.")

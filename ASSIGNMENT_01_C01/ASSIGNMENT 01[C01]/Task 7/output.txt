@@ -1,0 +1,8 @@
+TASK 7 - SOLVE RECURRENCE BY ITERATION
+T(n)=T(n/2)+c
+=T(n/4)+2c
+=T(n/8)+3c
+After j steps: T(n)=T(n/2^j)+jc.
+Stop when n/2^j <= 1 => j >= log2(n).
+Thus T(n)=T(1)+c*ceil(log2(n)) = Theta(log n).
+Method is applicable because each recursive step halves the input and adds constant work.

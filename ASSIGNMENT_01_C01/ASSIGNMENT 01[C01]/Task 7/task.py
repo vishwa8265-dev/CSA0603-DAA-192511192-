@@ -1,0 +1,8 @@
+print("TASK 7 - SOLVE RECURRENCE BY ITERATION")
+print("T(n)=T(n/2)+c")
+print("=T(n/4)+2c")
+print("=T(n/8)+3c")
+print("After j steps: T(n)=T(n/2^j)+jc.")
+print("Stop when n/2^j <= 1 => j >= log2(n).")
+print("Thus T(n)=T(1)+c*ceil(log2(n)) = Theta(log n).")
+print("Method is applicable because each recursive step halves the input and adds constant work.")

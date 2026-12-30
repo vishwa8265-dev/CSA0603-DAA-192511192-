@@ -1,0 +1,6 @@
+TASK 10 - THEORY VS EXPERIMENT
+Linear absent search grows with n because it checks every record.
+Binary search grows logarithmically because each comparison halves the range.
+Hash lookup is expected constant time after index construction; building the index grows linearly.
+Small timing fluctuations can occur due to interpreter overhead, CPU scheduling, caching and measurement noise.
+Use the Task 9 output generated on your own computer when writing the final measured comparison.

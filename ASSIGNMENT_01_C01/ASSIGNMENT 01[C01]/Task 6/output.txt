@@ -1,0 +1,5 @@
+TASK 6 - RECURRENCE
+Recursive binary search makes at most ONE recursive call.
+Each call compares the middle key and discards about half the n records.
+Subproblem size: floor(n/2); outside work: constant c; base case: n<=1.
+Recurrence: T(n)=T(floor(n/2))+c for n>1; T(1)=c0.

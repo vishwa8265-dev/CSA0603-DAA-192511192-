@@ -1,0 +1,8 @@
+TASK 1 - ALGORITHM DESIGN
+1) Iterative linear search: scan each record until target is found.
+2) Recursive binary search: repeatedly halve a SORTED list.
+3) Hash-table indexing: build key -> position map, then lookup.
+Linear result: 1
+Binary result: 1
+Hash result: 1
+Preprocessing: linear none; binary sorting O(n log n); hash build expected O(n).

@@ -1,0 +1,8 @@
+TASK 5 - ASYMPTOTIC ANALYSIS
+Linear: O(n), Omega(1), Theta(n) for average/worst scan.
+Binary: O(log n), Omega(1), Theta(log n) worst case on sorted data.
+Hash: expected O(1), expected Theta(1); pathological worst-case O(n).
+n=1,000: linear worst comparisons=1,000; binary levels~10; hash expected probes~constant.
+n=10,000: linear worst comparisons=10,000; binary levels~14; hash expected probes~constant.
+n=100,000: linear worst comparisons=100,000; binary levels~17; hash expected probes~constant.
+n=1,000,000: linear worst comparisons=1,000,000; binary levels~20; hash expected probes~constant.

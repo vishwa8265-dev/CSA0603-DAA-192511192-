@@ -1,0 +1,6 @@
+TASK 11 - FINAL DESIGN RECOMMENDATION
+Recommend a hash-table index for repeated exact registration-number lookup.
+Expected build: Theta(n); expected lookup: Theta(1); q lookups after build: Theta(n+q).
+It avoids scanning up to one million records for every request and avoids sorting solely for exact lookup.
+Trade-offs: O(n) extra memory, collision worst case O(n), and index consistency after updates.
+Use measured Task 9 timings and memory observations to complete the experimental defence.

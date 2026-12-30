@@ -1,0 +1,9 @@
+TASK 3 - MATHEMATICAL DERIVATION
+Linear: C(n)=k if target at 1-based position k; absent => n.
+  Best C(n)=1; worst C(n)=n; average successful C(n)=(n+1)/2.
+  Therefore search T(n)=Theta(n) average/worst; Theta(1) best.
+Binary: T(n)=T(floor(n/2))+c, T(1)=c.
+  After j levels n/2^j <= 1 => j >= log2(n), so T(n)=Theta(log n).
+  If unsorted, sorting Theta(n log n) + one query Theta(log n) = Theta(n log n).
+Hash: n expected O(1) insertions => build Theta(n); query expected Theta(1).
+  q queries after build: expected Theta(n+q); memory O(n).
